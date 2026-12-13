@@ -13,6 +13,14 @@ DryRun DSA is a LeetCode learning project with an interactive problem-solving we
 | `PROBLEM_SETUP.md` | Problem setup guidance |
 | `SEO_INSTRUCTIONS.md`, `SEO_INTEGRATION.md` | SEO guidance and integration notes |
 
+## System architecture diagram
+
+The animated end-to-end architecture below shows the repository components, Kaggle execution stages, CPU/GPU boundaries, NVENC encoding, outputs, and validation signals.
+
+![DryRun DSA animated architecture](docs/architecture/dryrun-dsa-architecture.svg)
+
+Open [the standalone animated SVG](docs/architecture/dryrun-dsa-architecture.svg) to inspect or zoom the full-resolution diagram.
+
 ## Video production architecture
 
 - **Video renderer:** Remotion 4.x with React.
